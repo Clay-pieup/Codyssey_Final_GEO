@@ -12,6 +12,7 @@ venv/
 # 배포 도구가 만드는 폴더
 .vercel/
 node_modules/
+geo_frontend/dist/
 
 # 운영체제가 만드는 파일
 .DS_Store
