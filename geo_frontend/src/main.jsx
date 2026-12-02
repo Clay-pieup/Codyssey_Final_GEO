@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import {
   ArrowRight, BarChart3, Bot, CheckCircle2, ChevronRight,
-  ClipboardCheck, Compass, Mail, MapPin, Search, ShieldCheck, Store,
+  ClipboardCheck, Mail, MapPin, Search, ShieldCheck, Store,
   Utensils, X
 } from "lucide-react";
 import { ReportHero, ReportOverview } from "./ReportDashboard.jsx";
@@ -12,6 +12,7 @@ import { ReportAgent } from "./ReportAgent.jsx";
 import { ReportQuickAsk } from "./ReportQuickAsk.jsx";
 import { DiagnosisProgress } from "./DiagnosisProgress.jsx";
 import "./styles.css";
+import logoUrl from "./assets/logo.png";
 
 // ---------- 사장님 의견 팝업 (피드백, 10/31 화면 담당과 현장 논의) ----------
 const EMPTY_FEEDBACK = { clarity: 0, accuracy: "", competitors: "", useful: "", comment: "", email: "", consent: false };
@@ -350,8 +351,7 @@ menu: ""
     <div className="app-shell">
       <header className="topbar">
         <a className="brand" href="#" onClick={(e) => { e.preventDefault(); reset(); }}>
-          <span className="brand-mark"><Compass size={21} /></span>
-          <span>우리가게 <span className="brand-dot">AI</span> 점검</span>
+          <img className="brand-logo" src={logoUrl} alt="우리가게 AI 점검" />
         </a>
         <div className="topbar-right">
           <span className="status-dot" /> 외식업 매장 AI 노출 진단

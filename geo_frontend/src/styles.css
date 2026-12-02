@@ -19,8 +19,7 @@ button { cursor: pointer; }
 .app-shell { min-height: 100vh; }
 .topbar { height: 72px; display:flex; align-items:center; justify-content:space-between; padding:0 max(calc((100vw - 1160px)/2), 28px); background:rgba(255,255,255,.9); border-bottom:1px solid #eceef5; }
 .brand { display:flex; align-items:center; gap:10px; font-size:22px; font-weight:800; letter-spacing:-1px; color:var(--ink); text-decoration:none; }
-.brand-mark { display:grid; place-items:center; width:36px; height:36px; color:white; border-radius:12px; background:linear-gradient(140deg,#7967ee,#5544c4); }
-.brand-dot { color:#7866e8; }
+.brand-logo { display:block; height:38px; width:auto; }
 .topbar-right { display:flex; align-items:center; gap:9px; color:#747b91; font-size:12px; }
 .status-dot { width:7px; height:7px; border-radius:50%; background:#2cb58a; }
 
@@ -67,7 +66,7 @@ footer { display:flex; justify-content:space-between; align-items:center; gap:12
   .hero { grid-template-columns:1fr; padding:40px 12px 25px; }.hero-visual { height:220px; margin-top:10px; }.content-grid { grid-template-columns:1fr; gap:28px; padding:35px 12px; }.intro-column { padding-top:0; }.steps { display:none; }.feature-strip { grid-template-columns:1fr; padding:22px; }.floating-top { right:4%; }.floating-bottom { left:4%; }
 }
 @media (max-width: 520px) {
-  .topbar { height:62px; padding:0 17px; }.topbar-right { font-size:0; gap:4px; }.topbar-right .status-dot { display:none; }.topbar-right .icon-button { margin:0; }.brand { font-size:20px; }main { padding:0 15px; }.hero { padding:35px 2px 20px; }.hero h1 { font-size:35px; }.hero-desc { font-size:12px; }.hero-points { gap:10px; }.hero-points span { font-size:10px; }.hero-visual { transform:scale(.88); margin:-3px -20px; }.form-card { padding:22px 17px; }.form-heading h3 { font-size:18px; }.result-actions { flex-direction:column-reverse; }.result-actions .submit-button,.secondary-button { width:100%; }.result-section { padding:18px; }footer { padding:20px 16px; flex-wrap:wrap; }footer span:nth-child(2) { order:3; width:100%; }
+  .topbar { height:62px; padding:0 17px; }.topbar-right { font-size:0; gap:4px; }.topbar-right .status-dot { display:none; }.topbar-right .icon-button { margin:0; }.brand { font-size:20px; }.brand-logo { height:32px; }main { padding:0 15px; }.hero { padding:35px 2px 20px; }.hero h1 { font-size:35px; }.hero-desc { font-size:12px; }.hero-points { gap:10px; }.hero-points span { font-size:10px; }.hero-visual { transform:scale(.88); margin:-3px -20px; }.form-card { padding:22px 17px; }.form-heading h3 { font-size:18px; }.result-actions { flex-direction:column-reverse; }.result-actions .submit-button,.secondary-button { width:100%; }.result-section { padding:18px; }footer { padding:20px 16px; flex-wrap:wrap; }footer span:nth-child(2) { order:3; width:100%; }
 }
 
 /* 가게 검색 (10/31) */
